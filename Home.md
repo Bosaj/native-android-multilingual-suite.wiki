@@ -5,6 +5,8 @@
 [![Project Board](https://img.shields.io/badge/Project_Board-Project_36-blue?style=flat-square&logo=github)](https://github.com/users/Bosaj/projects/36)
 [![Curated List](https://img.shields.io/badge/Curated_List-ENIAD_Academic_Projects-gold?style=flat-square&logo=github)](https://github.com/stars/Bosaj/lists/eniad-academic-projects)
 
+**Download page:** <https://bosaj.github.io/native-android-multilingual-suite/> (direct download of the latest release, with install steps)
+
 Welcome to the official technical documentation and engineering reference for **ENIAD Native Android Mobile Architecture Suite**.
 
 ---
